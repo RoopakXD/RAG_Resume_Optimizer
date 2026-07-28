@@ -1,7 +1,5 @@
 # Resume Optimizer with Llamaindex
 
-![GIf](./demo.gif)
-
 A powerful AI-powered resume optimization tool that helps job seekers enhance their resumes based on specific job requirements. Built with Streamlit and powered by Nebius AI, this application provides targeted suggestions to improve your resume's effectiveness.
 
 ## Features
@@ -23,16 +21,14 @@ A powerful AI-powered resume optimization tool that helps job seekers enhance th
 
 - Python 3.10 or higher
 - PDF resume file
-- Create an account at [Nebius Token Factory](https://dub.sh/nebius)
-- Get Nebius [API Keys](https://dub.sh/nebius)
+- Gemini API Key ( preferred - model 3.5 flash or 3.6 flash)
 
 ## Installation
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Arindam200/awesome-ai-apps.git
-cd rag_apps/resume_optimizer
+git clone https://github.com/RoopakXD/RAG_Resume_Optimizer.git
 ```
 
 2. Install the required dependencies:
@@ -48,7 +44,7 @@ uv sync
 3. Create a `.env` file in the project root and add your Nebius API key:
 
 ```
-NEBIUS_API_KEY=your_api_key_here
+GEMINI_API_KEY=your_api_key_here
 ```
 
 ## Usage
